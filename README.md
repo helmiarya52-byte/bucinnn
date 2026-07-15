@@ -1,0 +1,2 @@
+# bucinnn
+latihan
